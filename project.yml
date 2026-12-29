@@ -1,0 +1,42 @@
+name: DormLightApp
+options:
+  bundleIdPrefix: com.dormlight
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: false
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGNING_REQUIRED: "NO"
+targets:
+  DormLightApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: DormLightApp
+    info:
+      path: DormLightApp/Info.plist
+      properties:
+        CFBundleDisplayName: 床上灯
+        CFBundleName: DormLight
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        UIUserInterfaceStyle: Dark
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSBluetoothAlwaysUsageDescription: "用于通过蓝牙直连控制你的床上灯带（无需切换 Wi-Fi）"
+        NSBluetoothPeripheralUsageDescription: "用于连接 DormLight 宿舍智能灯带"
+        LSRequiresIPhoneOS: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dormlight.app
+        PRODUCT_NAME: DormLight
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
